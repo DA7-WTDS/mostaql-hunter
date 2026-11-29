@@ -574,5 +574,50 @@
     "score": 5,
     "bids": 9,
     "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1295417-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D9%84%D9%88%D8%AD%D8%A9-%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%B5%D8%AD%D9%8A%D8%A9-%D8%AC%D8%A7%D9%87%D8%B2%D8%A9-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82",
+    "title": "تحويل لوحة رعاية صحية جاهزة لتطبيق",
+    "status": "rejected",
+    "reason": "too_many_bids (24 > 10)",
+    "score": 0,
+    "bids": 24,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1295946-%D8%A5%D9%86%D8%B4%D8%A7%D8%B1-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A8%D8%B3%D9%8A%D8%B7-%D9%88%D8%B1%D8%A8%D8%B7-%D9%86%D8%B8%D8%A7%D9%85-%D8%AF%D9%81%D8%B9",
+    "title": "إنشار متجر بسيط وربط نظام دفع",
+    "status": "rejected",
+    "reason": "too_many_bids (25 > 10)",
+    "score": 0,
+    "bids": 25,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1295932-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D9%86%D8%B8%D8%A7%D9%85-%D9%84%D8%A7%D8%B3%D8%AA%D9%8A%D8%B1%D8%A7%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D9%84%D9%82%D8%A7%D8%A6%D9%8A%D8%A7-%D9%85%D9%86-%D9%85%D9%86%D8%B5%D8%A9-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9",
+    "title": "إعداد نظام لاستيراد البيانات تلقائياً من منصة خارجية",
+    "status": "rejected",
+    "reason": "too_many_bids (30 > 10)",
+    "score": 0,
+    "bids": 30,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1295930-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%88%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AF%D8%B1%D8%AF%D8%B4%D8%A9-%D8%B5%D9%88%D8%AA%D9%8A%D8%A9",
+    "title": "إعادة ترتيب وتعديل واجهات تطبيق دردشة صوتية",
+    "status": "rejected",
+    "reason": "llm_rejected: This is a mobile frontend UI/UX redesign job using React Native and Expo, which falls outside the backend engineer profile.",
+    "score": 15,
+    "bids": 9,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1295917-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%BA%D8%B1%D9%81-%D8%B5%D9%88%D8%AA%D9%8A%D8%A9-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1%D8%A9-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%D9%88%D9%83%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D9%85%D8%B6%D9%8A%D9%81%D9%8A%D9%86-%D9%84%D9%84%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-%D9%88%D8%A7%D9%84%D8%A2%D9%8A%D9%81%D9%88%D9%86",
+    "title": "تطوير تطبيق غرف صوتية مباشرة بنظام وكالات ومضيفين للأندرويد والآيفون",
+    "status": "rejected",
+    "reason": "too_many_bids (15 > 10)",
+    "score": 0,
+    "bids": 15,
+    "budget": "غير محدد"
   }
 ]
