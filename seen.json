@@ -700,5 +700,68 @@
     "score": 0,
     "bids": 56,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296113-%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%B9%D8%A8%D8%B1-whatsapp-cloud-api-%D9%85%D8%B9-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%88%D8%A7%D8%B1%D8%AF-%D9%85%D8%B4%D8%A7%D8%A8%D9%87%D8%A9-%D9%84%D9%85%D9%86%D8%B5%D8%A9-whatsbox",
+    "title": "تجهيز منصة تسويق عبر WhatsApp Cloud API مع صندوق وارد (مشابهة لمنصة WhatsBox)",
+    "status": "rejected",
+    "reason": "too_many_bids (24 > 10)",
+    "score": 0,
+    "bids": 24,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296112-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%B5%D9%81%D8%AD%D8%A9-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A-quiz-%D9%84%D8%A7%D8%AE%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%B7%D9%88%D8%B1-%D9%85%D8%B9-%D8%B1%D9%81%D8%B9%D9%87%D8%A7-%D8%B9%D9%84%D9%89-netlify",
+    "title": "تصميم وبرمجة صفحة اختبار تفاعلي (Quiz) لاختيار العطور مع رفعها على Netlify",
+    "status": "rejected",
+    "reason": "too_many_bids (66 > 10)",
+    "score": 0,
+    "bids": 66,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296105-%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A8%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84-%D9%88%D8%A7%D8%B6%D8%A7%D9%81%D8%A9-%D8%A7%D9%84%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A%D8%A9-%D9%84%D9%84%D9%88%D8%A7%D8%AC%D9%87%D9%87-%D8%A8%D9%85%D8%AD%D8%AA%D9%88%D9%8A%D8%A7%D8%AA%D9%87%D8%A7",
+    "title": "تحديث الموقع الإلكتروني بالكامل واضافة اللغة الإنجليزية للواجهه بمحتوياتها",
+    "status": "rejected",
+    "reason": "too_many_bids (55 > 10)",
+    "score": 0,
+    "bids": 55,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296096-%D9%84%D8%B9%D8%A8%D8%A9-%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84-2d-%D9%85%D9%86-%D9%86%D9%88%D8%B9-idle-tycoon-management-game",
+    "title": "لعبة موبايل 2D من نوع Idle Tycoon / Management Game",
+    "status": "rejected",
+    "reason": "llm_rejected: This is a 2D mobile game development project using Godot or Unity, which does not match backend engineering skills.",
+    "score": 10,
+    "bids": 10,
+    "budget": "$2500"
+  },
+  {
+    "url": "https://mostaql.com/project/1296095-%D8%AD%D9%84-%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D9%81%D9%8A-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B7%D9%88%D8%B1",
+    "title": "حل مشكلة في حساب المطور",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 4,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1296093-%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A9-%D9%84%D9%85%D8%AF%D8%A9-%D8%B3%D8%A7%D8%B9%D8%A9-%D9%85%D8%B9-%D8%AE%D8%A8%D9%8A%D8%B1-%D8%A3%D9%85%D9%86-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%88%D9%8A%D8%A8-%D9%88%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D8%A8%D8%A9",
+    "title": "استشارة لمدة ساعة مع خبير أمن سيبراني لتطبيقات الويب والسحابة",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 9,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1296080-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%AE%D8%B7%D8%A9-seo-%D8%B4%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%85%D9%88%D9%82%D8%B9-stone-beam-demolition-%D9%88%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D8%A7%D9%84%D8%AA%D9%82%D9%86%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D9%88%D8%A7%D9%84%D8%AA%D8%AA%D8%A8%D8%B9",
+    "title": "تنفيذ خطة SEO شاملة لموقع Stone Beam Demolition وتحسين الأداء التقني والمحتوى والتتبع",
+    "status": "rejected",
+    "reason": "too_many_bids (12 > 10)",
+    "score": 0,
+    "bids": 12,
+    "budget": "غير محدد"
   }
 ]
