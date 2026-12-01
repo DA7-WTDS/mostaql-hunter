@@ -925,5 +925,32 @@
     "score": 0,
     "bids": 94,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296390-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+    "title": "إنشاء موقع الكتروني",
+    "status": "rejected",
+    "reason": "too_many_bids (58 > 10)",
+    "score": 0,
+    "bids": 58,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296387-%D8%A7%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+    "title": "انشاء موقع الكتروني",
+    "status": "rejected",
+    "reason": "too_many_bids (68 > 10)",
+    "score": 0,
+    "bids": 68,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296266-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+    "title": "تصميم موقع الكتروني",
+    "status": "rejected",
+    "reason": "too_many_bids (93 > 10)",
+    "score": 0,
+    "bids": 93,
+    "budget": "غير محدد"
   }
 ]
