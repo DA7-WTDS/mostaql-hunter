@@ -952,5 +952,149 @@
     "score": 0,
     "bids": 93,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296583-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A-%D8%B3%D9%8A%D8%A7%D8%B3%D8%A7%D8%AA-google-play-%D9%84%D8%AF%D9%8A%D8%A9-%D8%AE%D8%A8%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D9%82%D9%88%D9%81%D8%A9",
+    "title": "خبير في سياسات Google Play لدية خبرة في استعادة الحسابات الموقوفة",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 0,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1296580-%D9%85%D8%B7%D9%88%D8%B1-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5-%D9%81%D9%8A-%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D8%A3%D8%AF%D8%A7%D8%A1-%D9%88%D9%82%D8%A7%D8%A8%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%B9-rust-laravel",
+    "title": "مطور متخصص في تحسين الأداء وقابلية التوسع (Rust & Laravel)",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 5,
+    "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1296565-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D9%81%D9%8A-%D8%AA%D8%AD%D9%82%D9%82-%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D9%84%D8%AD%D8%B3%D8%A7%D8%A8-%D9%85%D8%B7%D9%88%D8%B1-%D9%82%D9%88%D9%82%D9%84",
+    "title": "مساعدة في تحقق الهوية لحساب مطور قوقل",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 3,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1296550-%D9%81%D8%AD%D8%B5-%D8%A3%D9%85%D8%A7%D9%86-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%81%D9%8A%D8%B3%D8%A8%D9%88%D9%83",
+    "title": "فحص أمان حساب فيسبوك",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 6,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1214245-%D8%B1%D8%A8%D8%B7-%D9%86%D8%B8%D8%A7%D9%85-%D8%B7%D8%A8%D9%8A-%D9%85%D8%B9-api-%D9%86%D9%81%D9%8A%D8%B3-%D9%84%D9%84%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A",
+    "title": "ربط نظام طبي مع API نفيس للتأمين الصحي",
+    "status": "rejected",
+    "reason": "too_many_bids (35 > 10)",
+    "score": 0,
+    "bids": 35,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296506-%D8%B1%D9%81%D8%B9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B9%D9%84%D9%89-app-store-%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D8%B9%D9%84%D9%89-google-play-%D9%88%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D9%86%D8%B4%D8%B1-%D8%A7%D9%84%D8%A2%D9%84%D9%8A-%D8%B9%D8%A8%D8%B1-github-cicd",
+    "title": "رفع تطبيق على App Store وتحديث على Google Play وربط النشر الآلي عبر GitHub (CI/CD)",
+    "status": "rejected",
+    "reason": "too_many_bids (26 > 10)",
+    "score": 0,
+    "bids": 26,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296472-%D8%B1%D8%A8%D8%B7-%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%85%D8%B9-%D8%A8%D9%88%D8%AA-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9",
+    "title": "ربط واتساب الأعمال مع بوت لمشروع وساطة",
+    "status": "rejected",
+    "reason": "too_many_bids (43 > 10)",
+    "score": 0,
+    "bids": 43,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296469-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D8%AA%D8%A7%D8%AC%D8%B1-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%85%D8%AA%D8%AC%D8%B1",
+    "title": "متخصص إدارة وتطوير متاجر إلكترونية لتطوير وإدارة متجر",
+    "status": "rejected",
+    "reason": "too_many_bids (36 > 10)",
+    "score": 0,
+    "bids": 36,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296468-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AF%D8%B1%D8%AF%D8%B4%D8%A9-%D9%88%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D9%88%D8%BA%D8%B1%D9%81-%D8%B5%D9%88%D8%AA%D9%8A%D8%A9",
+    "title": "إنشاء تطبيق دردشة وألعاب وغرف صوتية",
+    "status": "rejected",
+    "reason": "too_many_bids (31 > 10)",
+    "score": 0,
+    "bids": 31,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296446-%D8%A8%D9%86%D8%A7%D8%A1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%85%D8%A7%D9%84%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%A7%D8%B3%D9%84-%D9%85%D8%AA%D8%B9%D8%AF%D8%AF-%D8%A7%D9%84%D9%81%D8%B1%D9%88%D8%B9-%D9%84%D9%85%D9%86%D8%B5%D8%A9-2wash",
+    "title": "بناء نظام إدارة مالك المغاسل (متعدد الفروع) لمنصة 2wash",
+    "status": "rejected",
+    "reason": "too_many_bids (81 > 10)",
+    "score": 0,
+    "bids": 81,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296436-%D9%85%D9%87%D9%86%D8%AF%D8%B3-%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A-python-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%AA%D8%A3%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA-%D8%B4%D9%86%D8%BA%D9%86",
+    "title": "مهندس برمجيات خبير في Python لتطوير منصة لمراقبة مواعيد تأشيرات شنغن",
+    "status": "rejected",
+    "reason": "too_many_bids (38 > 10)",
+    "score": 0,
+    "bids": 38,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296432-%D9%85%D8%B7%D9%88%D8%B1-power-bi-%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%84%D9%88%D8%AD%D8%A9-%D8%AA%D8%AD%D9%83%D9%85-%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84-%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%88%D8%A3%D8%B1%D8%A8%D8%A7%D8%AD-%D8%A7%D9%84%D8%AA%D8%AC%D8%B2%D8%A6%D8%A9",
+    "title": "مطور Power BI لبناء لوحة تحكم تنفيذية لتحليل مبيعات وأرباح التجزئة",
+    "status": "rejected",
+    "reason": "too_many_bids (77 > 10)",
+    "score": 0,
+    "bids": 77,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296424-%D8%A8%D9%86%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%AA%D9%85%D8%B1%D9%8A%D8%B6%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D9%86%D8%A7%D8%B2%D9%84",
+    "title": "بناء تطبيق خدمات تمريضية للمنازل",
+    "status": "rejected",
+    "reason": "too_many_bids (73 > 10)",
+    "score": 0,
+    "bids": 73,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296429-%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D8%AD%D8%B5%D9%8A%D9%84-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D8%AC%D9%85%D8%B9%D9%8A%D8%A9-%D8%AE%D9%8A%D8%B1%D9%8A%D8%A9",
+    "title": "نظام تحصيل إلكتروني لجمعية خيرية",
+    "status": "rejected",
+    "reason": "too_many_bids (59 > 10)",
+    "score": 0,
+    "bids": 59,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296406-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8%D9%8A",
+    "title": "تصميم موقع احترافي لشركة مقاولات - البناء الذهبي",
+    "status": "rejected",
+    "reason": "too_many_bids (95 > 10)",
+    "score": 0,
+    "bids": 95,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296398-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D9%88%D9%8A%D8%A8-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF-%D9%88%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D9%87%D8%B1%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9",
+    "title": "تطوير نظام ويب لإدارة العقود والدورات الشهرية والاعتمادات بين المشاريع",
+    "status": "rejected",
+    "reason": "too_many_bids (91 > 10)",
+    "score": 0,
+    "bids": 91,
+    "budget": "غير محدد"
   }
 ]
