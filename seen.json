@@ -1222,5 +1222,122 @@
     "score": 0,
     "bids": 74,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296937-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%84%D8%B1%D8%A8%D8%B7-%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A8%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AF%D9%81%D8%AA%D8%B1%D8%A9",
+    "title": "مبرمج لربط منصات التجارة الالكترونية ببرنامج دفترة",
+    "status": "rejected",
+    "reason": "llm_rejected: The project involves integrating Zid, which is explicitly on your reject list.",
+    "score": 25,
+    "bids": 8,
+    "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1296928-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%B3%D9%83%D9%86%D9%8A%D8%A9",
+    "title": "نظام ادارة وحدات سكنية",
+    "status": "rejected",
+    "reason": "too_many_bids (24 > 10)",
+    "score": 0,
+    "bids": 24,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296920-%D8%B5%D9%81%D8%AD%D8%A9-%D9%88%D9%8A%D8%A8-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%B9%D9%82%D9%88%D8%AF-%D8%AA%D9%88%D9%81%D9%8A%D8%B1-%D8%A7%D9%84%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D9%84%D8%A9",
+    "title": "صفحة ويب لإدارة ومتابعة عقود توفير القوى العاملة",
+    "status": "rejected",
+    "reason": "too_many_bids (23 > 10)",
+    "score": 0,
+    "bids": 23,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296915-%D8%A5%D8%B6%D8%A7%D9%81%D8%A9-%D9%86%D8%B8%D8%A7%D9%85-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%82%D9%88%D8%AF-%D9%88%D8%A7%D9%84%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A5%D9%84%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82",
+    "title": "إضافة نظام إدارة العقود والتوقيع الإلكتروني إلى مشروع تطبيق",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 6,
+    "budget": "$100"
+  },
+  {
+    "url": "https://mostaql.com/project/1296906-%D9%86%D8%B8%D8%A7%D9%85-%D8%AA%D8%AD%D9%83%D9%85-%D8%A8%D8%A7%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81-%D8%A7%D9%84%D9%85%D9%85%D9%88%D9%84%D8%A9-%D8%B9%D9%86-%D8%B7%D8%B1%D9%8A%D9%82-%D8%A7%D9%84%D8%AA%D9%82%D8%B3%D9%8A%D8%B7",
+    "title": "نظام تحكم بالهواتف الممولة عن طريق التقسيط",
+    "status": "rejected",
+    "reason": "llm_rejected: This project requires specialized native iOS/MDM mobile app development rather than backend engineering.",
+    "score": 10,
+    "bids": 1,
+    "budget": "$500"
+  },
+  {
+    "url": "https://mostaql.com/project/1295129-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%85%D8%AD%D8%AA%D8%B1%D9%81-%D9%84%D9%81%D8%AD%D8%B5-%D9%88%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D9%86%D8%B4%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D9%86%D9%88%D9%86-%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D9%88%D9%84%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9",
+    "title": "مطلوب مبرمج محترف لفحص وإصلاح وتطوير ونشر منصة نون اليمن ولوحة الإدارة",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 8,
+    "budget": "$500"
+  },
+  {
+    "url": "https://mostaql.com/project/1296797-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%A7%D9%84%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%86%D9%8A",
+    "title": "إنشاء منصة تعليمية إلكترونية تستهدف السوق العماني",
+    "status": "rejected",
+    "reason": "too_many_bids (97 > 10)",
+    "score": 0,
+    "bids": 97,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296850-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%83%D8%AA%D8%A7%D9%84%D9%88%D8%AC-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A-web-app-pwa",
+    "title": "تصميم وبرمجة كتالوج عقاري إلكتروني تفاعلي (Web App / PWA)",
+    "status": "rejected",
+    "reason": "too_many_bids (88 > 10)",
+    "score": 0,
+    "bids": 88,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296827-%D9%85%D9%88%D9%82%D8%B9-%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D8%AD%D8%B1%D9%83%D9%8A%D8%A9-%D8%AB%D9%82%D8%A7%D9%81%D9%8A%D8%A9",
+    "title": "موقع ألعاب حركية ثقافية",
+    "status": "rejected",
+    "reason": "too_many_bids (22 > 10)",
+    "score": 0,
+    "bids": 22,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296801-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%88%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-%D8%A3%D9%86%D8%B8%D9%85%D8%A9-erp-%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84-%D9%88%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%AD%D8%AA%D9%89-%D8%A7%D9%84%D8%A5%D8%B7%D9%84%D8%A7%D9%82",
+    "title": "خبير ومستشار أنظمة ERP لتحليل واختبار وتطوير النظام حتى الإطلاق",
+    "status": "rejected",
+    "reason": "too_many_bids (21 > 10)",
+    "score": 0,
+    "bids": 21,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296813-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5-%D9%81%D9%8A-%D8%B1%D8%A8%D8%B7-%D9%86%D8%B8%D8%A7%D9%85-odoo-%D9%85%D8%B9-%D8%B3%D9%84%D8%A9-%D9%88-%D9%88%D8%A7%D8%AA%D8%B3-%D8%A7%D8%A8",
+    "title": "متخصص في ربط نظام Odoo مع سلة و واتس اب",
+    "status": "rejected",
+    "reason": "too_many_bids (12 > 10)",
+    "score": 0,
+    "bids": 12,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296800-%D8%A8%D9%86%D8%A7%D8%A1-%D8%A8%D9%88%D8%AA-%D8%A7%D8%B2%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D9%86%D8%B5%D9%88%D8%B5-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%88%D8%B1-%D9%85%D8%B1%D8%A8%D9%88%D8%B7-%D8%A8%D8%A7%D9%84%D8%AF%D9%8A%D8%B3%D9%83%D9%88%D8%B1%D8%AF",
+    "title": "بناء بوت ازالة النصوص من الصور مربوط بالديسكورد",
+    "status": "rejected",
+    "reason": "too_many_bids (51 > 10)",
+    "score": 0,
+    "bids": 51,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1296802-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D9%88%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A8%D9%8A%D8%A6%D8%A9-gis-%D9%85%D9%81%D8%AA%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%AF%D8%B1-qgis-postgis-qfield-%D9%85%D8%B9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8",
+    "title": "تثبيت وإعداد بيئة GIS مفتوحة المصدر (QGIS + PostGIS + QField) مع تدريب",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 5,
+    "budget": "$250"
   }
 ]
