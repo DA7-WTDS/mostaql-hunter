@@ -1537,5 +1537,59 @@
     "score": 0,
     "bids": 26,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297301-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A2%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D8%AF%D8%AE%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D9%8A-%D9%84%D9%85%D8%B1%D8%A7%D8%AD%D9%84-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%AF%D9%88%D9%89-%D8%A7%D9%84%D8%A2%D9%84%D9%8A%D8%A9-%D9%85%D8%AF%D8%B9%D9%88%D9%85%D8%A9-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+    "title": "تنظيم آلية الإدخال والربط المنطقي لمراحل إعداد دراسات الجدوى الآلية (مدعومة بالذكاء الاصطناعي)",
+    "status": "rejected",
+    "reason": "too_many_bids (17 > 10)",
+    "score": 0,
+    "bids": 17,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297299-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%84%D9%87-%D8%AE%D8%A8%D8%B1%D8%A9-%D8%A8%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D9%8A%D8%B9%D9%8A%D8%AF-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%B5%D9%81%D8%AD%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-htmlcss",
+    "title": "مبرمج له خبرة بتصميم الواجهات. يعيد تصميم صفحات الموقع باستخدام html/css",
+    "status": "rejected",
+    "reason": "too_many_bids (78 > 10)",
+    "score": 0,
+    "bids": 78,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297275-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%AF%D8%A7%D8%A6%D8%B1%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%84%D8%AC-%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D9%82-8085",
+    "title": "تصميم دائرة إلكترونية باستخدام المعالج الدقيق 8085",
+    "status": "rejected",
+    "reason": "llm_rejected: This is an electrical hardware and microprocessor circuit design task, completely outside the scope of a backend software engineer.",
+    "score": 0,
+    "bids": 0,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1297224-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%84%D8%B9%D8%A8%D8%A9-tic-tac-toe-xo-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%AF%D9%88%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-tinkercad",
+    "title": "تصميم وتنفيذ لعبة Tic-Tac-Toe (XO) باستخدام الدوائر المنطقية على Tinkercad",
+    "status": "rejected",
+    "reason": "too_many_bids (14 > 10)",
+    "score": 0,
+    "bids": 14,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297253-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A7%D8%AC%D9%87%D8%A7%D8%AA-%D8%A3%D9%85%D8%A7%D9%85%D9%8A%D8%A9-frontend-%D9%85%D8%AA%D8%AC%D8%A7%D9%88%D8%A8%D8%A9-%D9%88%D8%B3%D8%B1%D9%8A%D8%B9%D8%A9-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D9%88%D9%8A%D8%A8-%D8%AD%D8%AF%D9%8A%D8%AB%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-nextjs-%D9%88-react",
+    "title": "تطوير واجهات أمامية (Frontend) متجاوبة وسريعة لمنصة ويب حديثة باستخدام Next.js و React",
+    "status": "rejected",
+    "reason": "too_many_bids (92 > 10)",
+    "score": 0,
+    "bids": 92,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297249-%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1-microsoft-365-%D9%88copilot-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%8A%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7-%D9%88%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D8%AC",
+    "title": "مستشار Microsoft 365 وCopilot مستقل لمشاريع في الشرق الأوسط والخليج",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 6,
+    "budget": "$1000"
   }
 ]
