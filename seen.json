@@ -1591,5 +1591,32 @@
     "score": 0,
     "bids": 6,
     "budget": "$1000"
+  },
+  {
+    "url": "https://mostaql.com/project/1297328-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D9%86%D8%B8%D8%A7%D9%85-odoo-erp-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D9%84%D8%A7%D8%A8%D8%B3-%D8%B1%D8%AC%D8%A7%D9%84%D9%8A%D8%A9",
+    "title": "مشروع تأسيس نظام Odoo ERP لشركة ملابس رجالية",
+    "status": "rejected",
+    "reason": "llm_rejected: The project requires full Odoo ERP functional setup and integration with Shopify and Salla, which is outside the developer's core stack.",
+    "score": 15,
+    "bids": 10,
+    "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1297313-%D8%B3%D9%8A%D8%B3%D8%AA%D9%85-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D9%8A%D8%B9-%D9%88-%D8%B4%D8%B1%D8%A7%D8%A1-%D9%88%D8%A7%D9%8A%D8%AC%D8%A7%D8%B1",
+    "title": "سيستم إدارة شركة بيع و شراء وايجار",
+    "status": "rejected",
+    "reason": "too_many_bids (57 > 10)",
+    "score": 0,
+    "bids": 57,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297310-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%A8%D9%88%D8%AA-%D8%AA%D9%8A%D9%84%D9%8A%D8%AC%D8%B1%D8%A7%D9%85-%D9%84%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9-%D8%A3%D8%B2%D9%88%D8%A7%D8%AC-%D8%A7%D9%84%D8%B3%D9%8A%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%AD%D8%B8%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-uniswap",
+    "title": "برمجة بوت تيليجرام لمراقبة أزواج السيولة الجديدة لحظياً على Uniswap",
+    "status": "rejected",
+    "reason": "too_many_bids (18 > 10)",
+    "score": 0,
+    "bids": 18,
+    "budget": "غير محدد"
   }
 ]
