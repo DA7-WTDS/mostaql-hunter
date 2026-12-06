@@ -1618,5 +1618,77 @@
     "score": 0,
     "bids": 18,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297396-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%85%D9%86%D8%B5%D8%A9-%D8%A8%D8%B0%D9%88%D8%B1-%D8%A7%D9%84%D9%85%D9%88%D9%87%D8%A8%D8%A9-%D9%88%D8%A2%D9%81%D8%A7%D9%82-%D8%A7%D9%84%D8%A5%D8%A8%D8%AF%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9",
+    "title": "تصميم وبرمجة منصة بذور الموهبة وآفاق الإبداع المدرسية",
+    "status": "rejected",
+    "reason": "too_many_bids (28 > 10)",
+    "score": 0,
+    "bids": 28,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297385-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%AD%D8%A7%D8%B3%D8%A8-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%81%D9%8A-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%B4%D8%AC%D8%B1%D8%A9-%D8%A7%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%81%D8%B1-%D9%81%D9%8A-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A3%D9%88%D8%AF%D9%88-%D9%88%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%84%D9%8A%D9%87",
+    "title": "مطلوب محاسب خبير في تأسيس شجرة الحسابات من الصفر في برنامج أودو والعمل عليه",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 8,
+    "budget": "$1000"
+  },
+  {
+    "url": "https://mostaql.com/project/1292112-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D9%88%D8%A7%D8%B1%D8%B4%D8%A7%D8%AF-%D9%85%D9%87%D9%86%D9%8A-%D9%88%D9%8A%D8%A8-%D9%88-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%87%D8%A7%D8%AA%D9%81",
+    "title": "منصة تدريب وارشاد مهني ويب و تطبيق هاتف",
+    "status": "rejected",
+    "reason": "too_many_bids (75 > 10)",
+    "score": 0,
+    "bids": 75,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297370-%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9",
+    "title": "بناء منصة تعليمية تجارية متكاملة",
+    "status": "rejected",
+    "reason": "too_many_bids (58 > 10)",
+    "score": 0,
+    "bids": 58,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297366-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%88%D8%A5%D8%B6%D8%A7%D9%81%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AF%D8%B1%D8%AF%D8%B4%D8%A9-%D8%B5%D9%88%D8%AA%D9%8A%D8%A9-%D8%AF%D8%AE%D9%88%D9%84%D9%8A%D8%A7%D8%AA-%D9%81%D8%AE%D9%85%D8%A9-%D9%87%D8%AF%D8%A7%D9%8A%D8%A7-%D8%BA%D8%B1%D9%81-%D9%88%D8%A5%D8%B7%D8%A7%D8%B1%D8%A7%D8%AA-%D9%83%D8%AA%D8%A7%D8%A8%D8%A9-%D9%88%D8%A3%D8%B3%D9%85%D8%A7%D8%A1-%D9%85%D8%AA%D8%AD%D8%B1%D9%83%D8%A9",
+    "title": "إجراء تعديلات وإضافات على تطبيق دردشة صوتية (دخوليات فخمة، هدايا غرف، وإطارات كتابة وأسماء متحركة)",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 7,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1297351-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%AA%D9%86%D8%B3%D9%8A%D9%82-%D9%85%D8%AA%D8%AC%D8%B1-%D9%81%D8%B3%D8%A7%D8%AA%D9%8A%D9%86-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D8%B2%D8%AF",
+    "title": "إعادة تصميم وتنسيق متجر فساتين على منصة زد",
+    "status": "rejected",
+    "reason": "too_many_bids (15 > 10)",
+    "score": 0,
+    "bids": 15,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297338-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%84%D8%B9%D8%A8%D8%A9-%D9%83%D9%8A%D8%B1%D9%85-%D9%84%D9%84%D9%87%D9%88%D8%A7%D8%AA%D9%81-%D8%A7%D9%84%D8%B0%D9%83%D9%8A%D8%A9",
+    "title": "تنفيذ وتطوير لعبة كيرم للهواتف الذكية",
+    "status": "rejected",
+    "reason": "llm_rejected: This project is for Unity mobile game development, which falls completely outside the backend developer scope.",
+    "score": 10,
+    "bids": 4,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1297335-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%AA%D8%B1%D8%AA%D9%8A%D8%A8-%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D8%AA%D8%AC%D8%B1-%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%82%D8%A7%D8%A6%D9%85-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D8%B3%D9%84%D8%A9",
+    "title": "إعادة تصميم وترتيب واجهة متجر منتجات رقمية قائم على منصة سلة",
+    "status": "rejected",
+    "reason": "too_many_bids (18 > 10)",
+    "score": 0,
+    "bids": 18,
+    "budget": "غير محدد"
   }
 ]
