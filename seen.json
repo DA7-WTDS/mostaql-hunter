@@ -1771,5 +1771,41 @@
     "score": 0,
     "bids": 25,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297529-%D9%85%D9%86%D9%81%D8%B0-%D8%A3%D9%88%D8%AF%D9%88-%D8%A8%D8%A7%D9%84%D8%B3%D8%A7%D8%B9%D8%A9-%D8%A5%D9%86%D9%82%D8%A7%D8%B0-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%85%D8%AA%D8%B9%D8%AB%D8%B1-%D9%84%D8%B9%D9%85%D9%8A%D9%84-%D9%82%D8%A7%D8%A6%D9%85",
+    "title": "منفذ أودو بالساعة — إنقاذ تنفيذ متعثر لعميل قائم",
+    "status": "rejected",
+    "reason": "llm_rejected: Requires specialized Odoo ERP functional implementation and configuration rather than core backend development.",
+    "score": 20,
+    "bids": 4,
+    "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1297521-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%85%D8%AE%D8%B2%D9%88%D9%86-%D9%88%D9%85%D8%A8%D9%8A%D8%B9%D8%A7%D8%AA-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+    "title": "تصميم قاعدة بيانات لإدارة مخزون ومبيعات متجر إلكتروني.",
+    "status": "rejected",
+    "reason": "too_many_bids (55 > 10)",
+    "score": 0,
+    "bids": 55,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297513-%D8%A7%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%8A",
+    "title": "انشاء موقع تعريفي",
+    "status": "rejected",
+    "reason": "too_many_bids (82 > 10)",
+    "score": 0,
+    "bids": 82,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297501-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%88%D9%82%D8%B9-%D8%B9%D9%84%D9%89-%D8%A7%D9%88%D8%AF%D9%88-19-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84%D8%A7%D8%BA%D8%B0%D9%8A%D8%A9-%D9%81%D9%8A-%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D8%B1%D8%A7%D8%AA",
+    "title": "تصميم موقع على اودو 19 لشركة التجارة في الاغذية في دولة الامارات",
+    "status": "rejected",
+    "reason": "too_many_bids (17 > 10)",
+    "score": 0,
+    "bids": 17,
+    "budget": "غير محدد"
   }
 ]
