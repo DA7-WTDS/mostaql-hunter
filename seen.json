@@ -2194,5 +2194,68 @@
     "score": 0,
     "bids": 80,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298181-%D9%85%D8%B7%D9%88%D8%B1-%D9%88%D9%85%D8%B5%D9%85%D9%85-%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%84%D8%B9%D8%A8%D8%A9-%D8%B3%D8%A8%D8%A7%D9%82-%D8%A7%D9%84%D9%87%D8%AC%D9%86",
+    "title": "مطور ومصمم ألعاب لتطوير لعبة سباق الهجن",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 3,
+    "budget": "$2500"
+  },
+  {
+    "url": "https://mostaql.com/project/1298158-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%AE%D8%A7%D8%AF%D9%85-vps-%D8%A5%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%D9%8A-%D9%88%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A8%D8%A7%D8%A6%D8%B9-%D8%A3%D9%85%D8%A7%D8%B2%D9%88%D9%86",
+    "title": "إعداد خادم VPS إماراتي وحساب بائع أمازون",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 1,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1298044-%D8%A8%D9%86%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%88%D8%B5%D9%84%D9%86%D9%8A",
+    "title": "بناء تطبيق وصلني",
+    "status": "rejected",
+    "reason": "too_many_bids (20 > 10)",
+    "score": 0,
+    "bids": 20,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298150-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A-%D9%81%D9%8A-%D8%B3%D9%84%D8%A9",
+    "title": "تصميم متجر احترافي في سلة",
+    "status": "rejected",
+    "reason": "too_many_bids (38 > 10)",
+    "score": 0,
+    "bids": 38,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1297945-%D8%A8%D9%86%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%B1%D9%81%D9%8A%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%AF%D9%88%D8%A8",
+    "title": "بناء تطبيق رفيق المندوب",
+    "status": "rejected",
+    "reason": "too_many_bids (64 > 10)",
+    "score": 0,
+    "bids": 64,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298112-%D9%85%D8%B3%D8%AA%D9%82%D9%84-%D9%84%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%B4%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82",
+    "title": "مستقل لمراجعة شاملة لتطبيق",
+    "status": "rejected",
+    "reason": "too_many_bids (33 > 10)",
+    "score": 0,
+    "bids": 33,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298134-%D8%AE%D8%A8%D9%8A%D8%B1-programmatic-seo-%D9%88%D8%A7%D9%84%D8%A3%D8%AA%D9%85%D8%AA%D8%A9-%D9%88%D8%A7%D9%84%D9%86%D9%85%D9%88-%D8%A7%D9%84%D8%B9%D8%B6%D9%88%D9%8A-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-affiliate-marketing",
+    "title": "خبير Programmatic SEO والأتمتة والنمو العضوي لمشروع Affiliate Marketing",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 8,
+    "budget": "$1000"
   }
 ]
