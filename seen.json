@@ -2374,5 +2374,41 @@
     "score": 0,
     "bids": 44,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298386-%D9%83%D8%AA%D8%A7%D8%A8%D8%A9-report-%D9%84%D9%83%D9%88%D8%AF-%D8%A8%D8%B1%D9%85%D8%AC%D9%8A",
+    "title": "كتابة Report لكود برمجي",
+    "status": "rejected",
+    "reason": "too_many_bids (29 > 10)",
+    "score": 0,
+    "bids": 29,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298358-%D8%A7%D9%84%D8%AA%D8%AD%D9%84%D9%8A%D9%84-%D9%88%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D9%87%D9%86%D8%AF%D8%B3%D9%8A-%D9%84%D9%85%D9%86%D8%B5%D8%A9-saas-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B6%D9%8A%D8%A7%D9%81%D8%A9",
+    "title": "التحليل والتأسيس الهندسي لمنصة SaaS لإدارة وتشغيل عقارات الضيافة",
+    "status": "rejected",
+    "reason": "too_many_bids (57 > 10)",
+    "score": 0,
+    "bids": 57,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298350-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D9%85%D9%88%D9%82%D8%B9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D9%85%D9%83%D8%AA%D8%A8-%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9-full-stack-uiux",
+    "title": "تطوير وتحسين موقع إلكتروني لمكتب محاماة – Full Stack & UI/UX",
+    "status": "rejected",
+    "reason": "too_many_bids (82 > 10)",
+    "score": 0,
+    "bids": 82,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298343-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AC%D9%88%D8%A7%D9%84-%D9%84%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%AD%D9%81%D8%B8-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA",
+    "title": "تطوير تطبيق جوال للتنظيم وحفظ المعلومات",
+    "status": "rejected",
+    "reason": "too_many_bids (67 > 10)",
+    "score": 0,
+    "bids": 67,
+    "budget": "غير محدد"
   }
 ]
