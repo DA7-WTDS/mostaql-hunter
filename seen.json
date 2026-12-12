@@ -2410,5 +2410,86 @@
     "score": 0,
     "bids": 67,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298578-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-erp-systems",
+    "title": "مطلوب تطوير نظام ERP SYSTEMS",
+    "status": "rejected",
+    "reason": "too_many_bids (16 > 10)",
+    "score": 0,
+    "bids": 16,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298575-%D8%B1%D8%A8%D8%B7-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AF%D8%A8%D8%A7%D8%A8-%D8%A8%D9%85%D9%86%D8%B5%D8%A9-%D9%88%D8%B5%D9%84-%D9%88%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D8%AA%D8%B1%D8%AE%D9%8A%D8%B5-%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%86%D9%82%D9%84-%D8%B9%D8%A8%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D9%84%D9%88%D8%AC%D8%B3%D8%AA%D9%8A",
+    "title": "ربط تطبيق دباب بمنصة وصل واستخراج ترخيص هيئة النقل عبر منصة لوجستي",
+    "status": "rejected",
+    "reason": "llm_rejected: Involves backend REST API integration with Wasl, but entails heavy Saudi regulatory licensing procedures with an unspecified tech stack and an unrealistic budget.",
+    "score": 40,
+    "bids": 5,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1298259-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-laravel",
+    "title": "تطوير متجر إلكتروني متكامل باستخدام Laravel",
+    "status": "rejected",
+    "reason": "too_many_bids (30 > 10)",
+    "score": 0,
+    "bids": 30,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298485-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%84%D8%B9%D8%A8%D8%A9-3d",
+    "title": "تصميم لعبة 3D",
+    "status": "rejected",
+    "reason": "llm_rejected: This project requires 3D game development and 3D character design, which does not match your backend engineering profile.",
+    "score": 15,
+    "bids": 3,
+    "budget": "$1000"
+  },
+  {
+    "url": "https://mostaql.com/project/1298451-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%88%D8%B1%D9%81%D8%B9%D9%87-%D8%B9%D9%84%D9%89-%D9%85%D8%AA%D8%AC%D8%B1-%D8%AC%D9%88%D8%AC%D9%84-%D8%A8%D9%84%D8%A7%D9%8A-%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-admob",
+    "title": "تحويل تطبيق ورفعه على متجر جوجل بلاي وإدارة إعلانات AdMob",
+    "status": "rejected",
+    "reason": "too_many_bids (14 > 10)",
+    "score": 0,
+    "bids": 14,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298462-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%A3%D9%86%D8%B8%D9%85%D8%A9-%D9%85%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%B9%D9%85%D9%84%D9%8A%D8%A7%D8%AA-%D8%B4%D8%B1%D9%83%D8%A9-%D8%AD%D8%AF%D9%8A%D8%AF",
+    "title": "تنفيذ أعمال تطوير وإنشاء أنظمة مخصصة لإدارة عمليات شركة حديد",
+    "status": "rejected",
+    "reason": "too_many_bids (74 > 10)",
+    "score": 0,
+    "bids": 74,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298434-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D9%88%D8%B1%D9%81%D8%B9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%81%D9%8A%D8%AF%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D9%82%D8%B5%D9%8A%D8%B1%D8%A9-%D9%85%D8%AB%D9%84-%D9%83%D9%88%D8%A7%D9%8A-%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-%D9%85%D8%B9-%D9%84%D9%88%D8%AD%D8%A9-%D8%AA%D8%AD%D9%83%D9%85",
+    "title": "تعديل ورفع تطبيق فيديوهات قصيرة مثل كواي (أندرويد) مع لوحة تحكم",
+    "status": "rejected",
+    "reason": "too_many_bids (24 > 10)",
+    "score": 0,
+    "bids": 24,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298428-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A3%D8%B0%D8%A7%D9%86-%D9%83%D9%88%D8%AA%D9%84%D9%86-%D9%88%D9%86%D8%B4%D8%B1%D9%87-%D8%B9%D9%84%D9%89-%D8%AC%D9%88%D8%AC%D9%84-%D8%A8%D9%84%D8%A7%D9%8A",
+    "title": "مطلوب مبرمج أندرويد لبناء تطبيق أذان (كوتلن) ونشره على جوجل بلاي",
+    "status": "rejected",
+    "reason": "too_many_bids (38 > 10)",
+    "score": 0,
+    "bids": 38,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298427-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%85%D8%AE%D8%B7%D8%B7%D8%A7%D8%AA-dwgdxf-%D9%85%D8%B9%D9%85%D8%A7%D8%B1%D9%8A%D8%A9-%D8%A8%D8%AF%D9%82%D8%A9-%D9%84%D8%AA%D8%AD%D9%88%D9%8A%D9%84%D9%87%D8%A7-%D8%A5%D9%84%D9%89-%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%AB%D9%84%D8%A7%D8%AB%D9%8A-%D8%A7%D9%84%D8%A3%D8%A8%D8%B9%D8%A7%D8%AF",
+    "title": "تطوير نظام قراءة مخططات DWG/DXF معمارية بدقة لتحويلها إلى نموذج ثلاثي الأبعاد",
+    "status": "rejected",
+    "reason": "llm_rejected: Requires specialized computational geometry and in-browser CAD (DWG/DXF) parsing with Three.js rather than standard backend engineering.",
+    "score": 45,
+    "bids": 10,
+    "budget": "$250"
   }
 ]
