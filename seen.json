@@ -2491,5 +2491,158 @@
     "score": 45,
     "bids": 10,
     "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1298722-%D8%AA%D8%BA%D9%84%D9%8A%D9%81-%D8%B1%D8%A7%D8%A8%D8%B7-%D9%85%D9%86%D8%B5%D8%A9-%D9%88%D9%8A%D8%A8-%D8%AC%D8%A7%D9%87%D8%B2%D8%A9-%D8%A5%D9%84%D9%89-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-twa-%D9%88%D8%B1%D9%81%D8%B9%D9%87-%D8%B9%D9%84%D9%89-google-play",
+    "title": "تغليف رابط منصة ويب جاهزة إلى تطبيق أندرويد (TWA) ورفعه على Google Play",
+    "status": "rejected",
+    "reason": "too_many_bids (14 > 10)",
+    "score": 0,
+    "bids": 14,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298716-%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9-%D9%88%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9",
+    "title": "استكمال المرحلة الثانية من برنامج عيادة وصيدلية",
+    "status": "rejected",
+    "reason": "too_many_bids (41 > 10)",
+    "score": 0,
+    "bids": 41,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298714-%D9%85%D8%B7%D9%88%D8%B1-%D8%A8%D8%A7%D9%83-%D8%A5%D9%86%D8%AF-laravel-%D9%85%D8%AD%D8%AA%D8%B1%D9%81-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-erp-%D9%88%D9%86%D9%82%D8%A7%D8%B7-%D8%A8%D9%8A%D8%B9",
+    "title": "مطور باك إند Laravel محترف لتطوير نظام ERP ونقاط بيع",
+    "status": "rejected",
+    "reason": "too_many_bids (38 > 10)",
+    "score": 0,
+    "bids": 38,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298700-%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AD%D8%B3%D8%A7%D8%A8-%D8%A5%D9%86%D8%B3%D8%AA%D8%BA%D8%B1%D8%A7%D9%85-%D9%88%D9%85%D8%B9%D8%A7%D9%84%D8%AC%D8%A9-%D8%A7%D9%84%D8%A5%D8%BA%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D8%A3%D9%85%D9%86%D9%8A-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%B1%D8%B1-%D9%84%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-meta",
+    "title": "استعادة حساب إنستغرام ومعالجة الإغلاق الأمني المتكرر لحسابات  Meta",
+    "status": "rejected",
+    "reason": "llm_rejected: This is a social media account recovery and support task, not a software engineering or backend development project.",
+    "score": 5,
+    "bids": 3,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1298695-%D8%AA%D8%B1%D9%83%D9%8A%D8%A8-%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A8%D9%88%D8%AA-%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8-%D8%AC%D8%A7%D9%87%D8%B2-python-%D8%B9%D9%84%D9%89-whatsapp-cloud-api",
+    "title": "تركيب وتشغيل بوت واتساب جاهز (Python) على WhatsApp Cloud API",
+    "status": "rejected",
+    "reason": "too_many_bids (45 > 10)",
+    "score": 0,
+    "bids": 45,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298693-%D9%85%D8%B5%D9%85%D9%85-uiux-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%88%D9%82%D8%B9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+    "title": "مصمم UI/UX لتطوير موقع إلكتروني",
+    "status": "rejected",
+    "reason": "too_many_bids (37 > 10)",
+    "score": 0,
+    "bids": 37,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298682-%D8%A7%D9%86%D8%B4%D8%A7%D8%A1-%D9%88%D9%8A%D8%A8-%D8%B3%D8%A7%D9%8A%D8%AA",
+    "title": "انشاء  ويب سايت",
+    "status": "rejected",
+    "reason": "too_many_bids (78 > 10)",
+    "score": 0,
+    "bids": 78,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298677-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D9%88%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%86%D8%B8%D8%A7%D9%85-odoo-erp-%D9%85%D9%86-%D8%A7%D9%84%D8%B5%D9%81%D8%B1-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D8%B5%D9%86%D9%8A%D8%B9-%D9%88%D8%AA%D9%88%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A3%D8%A8%D9%88%D8%A7%D8%A8",
+    "title": "تأسيس وتنفيذ نظام Odoo ERP من الصفر لشركة تصنيع وتوريد الأبواب",
+    "status": "rejected",
+    "reason": "too_many_bids (16 > 10)",
+    "score": 0,
+    "bids": 16,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298680-%D9%86%D9%82%D9%84-%D9%85%D9%88%D9%82%D8%B9-%D8%B4%D8%B1%D9%83%D8%A9-%D8%B4%D8%AD%D9%86-%D9%88%D9%86%D9%82%D9%84-%D8%A3%D8%AB%D8%A7%D8%AB-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A-%D9%85%D9%86-%D9%88%D9%8A%D9%84%D8%AA-%D8%A5%D9%84%D9%89-%D9%88%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%D9%8A%D8%B3-%D8%B9%D9%84%D9%89-%D9%87%D9%88%D8%B3%D8%AA%D9%86%D8%AC%D8%B1",
+    "title": "نقل موقع شركة شحن ونقل أثاث (عربي/إنجليزي) من ويلت إلى ووردبريس على هوستنجر",
+    "status": "rejected",
+    "reason": "too_many_bids (23 > 10)",
+    "score": 0,
+    "bids": 23,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298654-%D8%AF%D9%85%D8%AC-%D8%A3%D9%88%D8%A7%D9%85%D8%B1-%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A9-lua",
+    "title": "دمج أوامر برمجية Lua",
+    "status": "rejected",
+    "reason": "too_many_bids (11 > 10)",
+    "score": 0,
+    "bids": 11,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298642-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%B9%D8%B6%D9%88%D9%8A%D8%A9-%D9%85%D8%B4%D8%A7%D8%A8%D9%87%D8%A9-%D9%84%D9%80-costco-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-lovable-%D9%88-supabase",
+    "title": "تطوير منصة تجارة إلكترونية بنظام العضوية (مشابهة لـ Costco) باستخدام Lovable و Supabase",
+    "status": "rejected",
+    "reason": "too_many_bids (67 > 10)",
+    "score": 0,
+    "bids": 67,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298638-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%B1%D8%B3%D8%A7%D8%A6%D9%84-%D8%AF%D9%8A%D8%B3%D9%83%D9%88%D8%B1%D8%AF-%D8%A7%D9%84%D9%89-%D8%AA%D9%84%D8%AC%D8%B1%D8%A7%D9%85-%D8%A7%D9%88-%D9%88%D8%A7%D8%AA%D8%B3%D8%A7%D8%A8",
+    "title": "تحويل رسائل ديسكورد الى تلجرام او واتساب",
+    "status": "rejected",
+    "reason": "too_many_bids (31 > 10)",
+    "score": 0,
+    "bids": 31,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1254776-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D8%AA%D8%AC%D8%B1-%D8%B3%D9%84%D8%A9-%D8%A8%D8%B4%D9%83%D9%84-%D8%A7%D8%AD%D8%AA%D8%B1%D8%A7%D9%81%D9%8A",
+    "title": "تصميم متجر سلة بشكل احترافي",
+    "status": "rejected",
+    "reason": "too_many_bids (27 > 10)",
+    "score": 0,
+    "bids": 27,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298633-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%AA%D8%B3%D9%88%D9%8A%D9%82-%D8%B3%D8%AD%D8%A7%D8%A8%D9%8A",
+    "title": "مطلوب برنامج تسويق سحابي",
+    "status": "rejected",
+    "reason": "too_many_bids (19 > 10)",
+    "score": 0,
+    "bids": 19,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298620-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-excel-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D8%AD%D8%B5%D8%B1-%D8%A7%D9%84%D9%83%D9%85%D9%8A%D8%A7%D8%AA-boq-%D9%88%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D8%B1-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AE%D9%84%D8%B5%D8%A7%D8%AA-ipc",
+    "title": "تصميم منظومة Excel متكاملة لحصر الكميات (BOQ) والتسعير والمستخلصات (IPC)",
+    "status": "rejected",
+    "reason": "too_many_bids (56 > 10)",
+    "score": 0,
+    "bids": 56,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298617-%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D9%88%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%D9%8A%D8%B3-%D8%B3%D8%B1%D9%8A%D8%B9-%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9-astra-spectra",
+    "title": "بناء موقع ووردبريس سريع لصيانة الأجهزة المنزلية (Astra + Spectra)",
+    "status": "rejected",
+    "reason": "too_many_bids (57 > 10)",
+    "score": 0,
+    "bids": 57,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1298469-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%88%D9%8A%D8%A8-%D9%84%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%B2-%D9%88%D8%A7%D9%84%D9%85%D9%87%D8%A7%D9%85-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D9%88%D9%85%D8%B2%D8%B1%D8%B9%D8%A9-%D8%A8%D9%83%D8%B3%D9%84-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D8%A9",
+    "title": "تطوير تطبيق ويب للتركيز والمهام والتقارير ومزرعة بكسل تفاعلية",
+    "status": "rejected",
+    "reason": "too_many_bids (87 > 10)",
+    "score": 0,
+    "bids": 87,
+    "budget": "غير محدد"
   }
 ]
