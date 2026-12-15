@@ -2887,5 +2887,50 @@
     "score": 0,
     "bids": 41,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1292923-%D8%AE%D8%A8%D9%8A%D8%B1-%D9%85%D8%AA%D9%82%D8%AF%D9%85-%D9%81%D9%8A-meta-whatsapp-business-platform-%D9%84%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%88%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D9%85%D9%86%D8%B5%D8%A9-saas-%D8%AA%D8%AC%D8%A7%D8%B1%D9%8A%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9",
+    "title": "خبير متقدم في Meta WhatsApp Business Platform لاعتماد وتجهيز منصة SaaS تجارية متكاملة",
+    "status": "rejected",
+    "reason": "too_many_bids (35 > 10)",
+    "score": 0,
+    "bids": 35,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299186-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-back-end-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-laravel-%D9%84%D8%AE%D9%85%D8%B3-%D9%88%D8%AD%D8%AF%D8%A7%D8%AA-%D8%A3%D8%B3%D8%A7%D8%B3%D9%8A%D8%A9",
+    "title": "تطوير Back-end باستخدام Laravel لخمس وحدات أساسية",
+    "status": "rejected",
+    "reason": "too_many_bids (36 > 10)",
+    "score": 0,
+    "bids": 36,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299120-%D8%A8%D9%86%D8%A7%D8%A1-%D9%85%D9%86%D8%B5%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%81%D9%8A-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
+    "title": "بناء منصة إلكترونية متخصصة في إدارة مدرسة تعليمية",
+    "status": "rejected",
+    "reason": "too_many_bids (68 > 10)",
+    "score": 0,
+    "bids": 68,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299104-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-ios-flutter-%D8%A3%D9%88-swift-%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%85%D8%AA%D8%AC%D8%B1-%D9%88%D8%AF%D9%84%D9%8A%D9%84-%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA-%D9%85%D8%B1%D8%A8%D9%88%D8%B7-%D8%A8%D9%80-api-%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A",
+    "title": "مبرمج تطبيقات iOS (Flutter أو Swift) لبناء تطبيق متجر ودليل منتجات مربوط بـ API خارجي",
+    "status": "rejected",
+    "reason": "too_many_bids (72 > 10)",
+    "score": 0,
+    "bids": 72,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299123-%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9-%D9%85%D9%86-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%88%D9%81-%D9%84%D8%A7%D9%8A%D9%86-%D9%88%D8%A7%D9%88%D9%86-%D9%84%D8%A7%D9%8A%D9%86",
+    "title": "استكمال المرحلة الثانية من منظومة العيادة اوف لاين واون لاين",
+    "status": "rejected",
+    "reason": "too_many_bids (47 > 10)",
+    "score": 0,
+    "bids": 47,
+    "budget": "غير محدد"
   }
 ]
