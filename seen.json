@@ -3157,5 +3157,14 @@
     "score": 0,
     "bids": 47,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299512-%D8%AA%D9%87%D9%8A%D8%A6%D8%A9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AC%D8%A7%D9%87%D8%B2-%D9%85%D8%B7%D9%88%D8%B1-%D8%B9%D8%A8%D8%B1-replit-%D9%88%D9%86%D8%B4%D8%B1%D9%87-%D8%B9%D9%84%D9%89-apple-app-store-%D9%88google-play",
+    "title": "تهيئة تطبيق جاهز مطور عبر Replit ونشره على Apple App Store وGoogle Play",
+    "status": "rejected",
+    "reason": "too_many_bids (20 > 10)",
+    "score": 0,
+    "bids": 20,
+    "budget": "غير محدد"
   }
 ]
