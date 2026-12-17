@@ -3076,5 +3076,41 @@
     "score": 0,
     "bids": 21,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299422-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-css-%D9%84%D9%85%D8%AA%D8%AC%D8%B1-%D8%B9%D9%84%D9%89-%D8%B3%D9%84%D8%A9",
+    "title": "تصميم css لمتجر على سلة",
+    "status": "rejected",
+    "reason": "too_many_bids (49 > 10)",
+    "score": 0,
+    "bids": 49,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299412-%D8%A5%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AD%D8%B3%D8%A7%D8%A8-google-play-developer-%D9%85%D8%AD%D8%B8%D9%88%D8%B1-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A7-%D8%A8%D8%B3%D8%A8%D8%A8-related-account-violation",
+    "title": "إستعادة حساب Google Play Developer محظور نهائيًا بسبب Related Account Violation",
+    "status": "rejected",
+    "reason": "llm_rejected: This is an administrative and legal account recovery request for Google Play, unrelated to backend software engineering.",
+    "score": 5,
+    "bids": 4,
+    "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1299402-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%88%D9%82%D8%B9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%AA%D8%B9%D8%B1%D9%8A%D9%81%D9%8A",
+    "title": "تصميم موقع إلكتروني تعريفي",
+    "status": "rejected",
+    "reason": "too_many_bids (95 > 10)",
+    "score": 0,
+    "bids": 95,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299393-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D8%AA%D9%86%D8%B8%D9%8A%D9%85-sharepoint-%D9%88%D8%B5%D9%84%D8%A7%D8%AD%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%B8%D9%81%D9%8A%D9%86-%D9%88%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8%D9%87%D9%85-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF",
+    "title": "إدارة وتنظيم SharePoint وصلاحيات الموظفين وتدريبهم عن بُعد",
+    "status": "rejected",
+    "reason": "llm_rejected: This is an IT administration and employee training job for Microsoft SharePoint and Office 365, completely outside backend software development.",
+    "score": 15,
+    "bids": 9,
+    "budget": "$250"
   }
 ]
