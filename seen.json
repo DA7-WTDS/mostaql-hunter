@@ -3310,5 +3310,32 @@
     "score": 0,
     "bids": 23,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299368-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D9%86%D8%B8%D8%A7%D9%85-%D9%86%D9%82%D8%A7%D8%B7-%D9%88%D9%85%D9%87%D8%A7%D9%85-%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-ai-%D8%B3%D9%88%D9%82-%D9%88%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D8%B5%D9%86%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D9%84%D9%88%D8%AD%D8%A9-%D8%AA%D8%AD%D9%83%D9%85",
+    "title": "تطوير تطبيق موبايل متكامل (نظام نقاط ومهام، أدوات AI، سوق، وتعاون صناع المحتوى) + لوحة تحكم",
+    "status": "rejected",
+    "reason": "too_many_bids (14 > 10)",
+    "score": 0,
+    "bids": 14,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299737-%D8%B9%D9%85%D9%84-%D8%A3%D8%AF%D8%A7%D8%A9-mcp-%D9%84%D9%82%D8%B1%D8%A7%D8%A1%D8%A9-%D9%88%D8%A7%D8%B3%D8%AA%D9%82%D8%A8%D8%A7%D9%84-%D8%A7%D9%84%D8%A8%D8%B1%D9%8A%D8%AF-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-%D8%A8%D9%8A-%D9%88%D8%A7%D9%84%D8%B1%D8%AF-%D8%B9%D9%84%D9%8A%D9%87%D8%A7-%D9%85%D9%86-%D8%AE%D9%84%D8%A7%D9%84-%D9%88%D9%83%D9%8A%D9%84-%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+    "title": "عمل أداة mcp لقراءة واستقبال البريد الإلكتروني الخاص بي والرد عليها من خلال وكيل ذكاء اصطناعي",
+    "status": "rejected",
+    "reason": "too_many_bids (43 > 10)",
+    "score": 0,
+    "bids": 43,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299744-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%B4%D8%B1%D9%83%D8%A9-%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%85%D8%B1%D8%AE%D8%B5%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A",
+    "title": "تأسيس شركة وساطة رقمية مرخصة من البنك المركزي السعودي",
+    "status": "rejected",
+    "reason": "too_many_bids (11 > 10)",
+    "score": 0,
+    "bids": 11,
+    "budget": "غير محدد"
   }
 ]
