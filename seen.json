@@ -3229,5 +3229,59 @@
     "score": 0,
     "bids": 23,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299659-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%85%D9%88%D9%82%D8%B9-%D9%88%D9%8A%D8%A8",
+    "title": "اختبار اختراق موقع ويب",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 3,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1299658-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-odoo-%D9%85%D9%86-%D9%86%D8%B3%D8%AE%D8%A9-%D9%84%D9%8A-%D8%A3%D8%AD%D8%AF%D8%AB-%D9%86%D8%B3%D8%AE%D8%A9",
+    "title": "تطوير odoo من نسخة ١٧ لي أحدث نسخة",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 9,
+    "budget": "$500"
+  },
+  {
+    "url": "https://mostaql.com/project/1299653-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D8%A5%D8%B6%D8%A7%D9%81%D9%8A-%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-orderhub",
+    "title": "مساعد مبرمج إضافي لإنجار البرمجة OrderHub",
+    "status": "rejected",
+    "reason": "too_many_bids (16 > 10)",
+    "score": 0,
+    "bids": 16,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299625-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%88%D9%82%D8%B9-cyclekw",
+    "title": "تطوير موقع Cyclekw",
+    "status": "rejected",
+    "reason": "too_many_bids (20 > 10)",
+    "score": 0,
+    "bids": 20,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299609-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%B3%D8%A4%D9%88%D9%84-%D8%A3%D9%85%D9%86-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A-%D8%A8%D8%AF%D9%88%D8%A7%D9%85-%D8%AC%D8%B2%D8%A6%D9%8A-80-%D8%B3%D8%A7%D8%B9%D8%A9-%D8%B4%D9%87%D8%B1%D9%8A%D8%A7-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D9%86%D8%A7%D8%B4%D8%A6%D8%A9",
+    "title": "مطلوب مسؤول أمن سيبراني بدوام جزئي (80 ساعة شهريًا) لشركة تقنية ناشئة",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 7,
+    "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1299605-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B4%D8%A7%D9%87%D8%AF%D8%A9-%D8%A7%D9%81%D9%84%D8%A7%D9%85-%D9%88%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA",
+    "title": "منصة مشاهدة افلام ومسلسلات",
+    "status": "rejected",
+    "reason": "too_many_bids (18 > 10)",
+    "score": 0,
+    "bids": 18,
+    "budget": "غير محدد"
   }
 ]
