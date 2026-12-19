@@ -3427,5 +3427,23 @@
     "score": 0,
     "bids": 69,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299855-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A5%D8%B9%D9%84%D8%A7%D9%86%D8%A7%D8%AA-%D8%B4%D8%A7%D8%B4%D8%A7%D8%AA-%D8%A8%D8%AC%D9%88%D8%AF%D8%A9-4k-%D9%88%D9%86%D8%B8%D8%A7%D9%85-%D9%83%D8%A7%D9%85%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%84%D9%81%D8%B1%D9%88%D8%B9-%D9%85%D8%B7%D8%A7%D8%B9%D9%85",
+    "title": "تطوير نظام إعلانات شاشات بجودة 4K ونظام كاميرات بالذكاء الاصطناعي لفروع مطاعم",
+    "status": "rejected",
+    "reason": "llm_rejected: Requires physical on-site presence in Riyadh for hardware installation alongside an unrealistic scope for the budget.",
+    "score": 25,
+    "bids": 6,
+    "budget": "$1000"
+  },
+  {
+    "url": "https://mostaql.com/project/1299844-%D8%A8%D9%86%D8%A7%D8%A1-mvp-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%88%D9%8A%D8%A8",
+    "title": "بناء MVP لتطبيق ويب",
+    "status": "rejected",
+    "reason": "too_many_bids (51 > 10)",
+    "score": 0,
+    "bids": 51,
+    "budget": "غير محدد"
   }
 ]
