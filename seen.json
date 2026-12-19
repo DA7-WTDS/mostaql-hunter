@@ -3364,5 +3364,68 @@
     "score": 15,
     "bids": 10,
     "budget": "$2500"
+  },
+  {
+    "url": "https://mostaql.com/project/1299825-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%85%D9%88%D8%A8%D8%A7%D9%8A%D9%84-%D9%85%D8%B9-%D8%A7%D9%84%D9%84%D9%87-ma3allah-%D8%A8%D8%AF%D9%8A%D9%84-%D8%A5%D8%B3%D9%84%D8%A7%D9%85%D9%8A-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-tiktok",
+    "title": "تطوير تطبيق موبايل \"مع الله - Ma3Allah\" - بديل إسلامي لتطبيق TikTok",
+    "status": "rejected",
+    "reason": "too_many_bids (20 > 10)",
+    "score": 0,
+    "bids": 20,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299813-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%B7%D9%88%D8%B1-%D9%88%D9%85%D8%AE%D8%AA%D8%B5-odoo-%D9%84%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D9%88%D8%AA%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%86%D8%B8%D8%A7%D9%85-%D8%A8%D8%B4%D9%83%D9%84-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D8%A9",
+    "title": "مطلوب مطور ومختص Odoo لتنفيذ وتهيئة النظام بشكل متكامل لشركة هندسية",
+    "status": "rejected",
+    "reason": "llm_rejected: This is an Odoo ERP functional implementation and consulting project rather than standard custom backend software development.",
+    "score": 20,
+    "bids": 10,
+    "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1299807-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%8A%D9%83%D9%85%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%B9%D9%84%D9%89-flutterflow",
+    "title": "مطلوب مبرمج يكمل مشروع على FlutterFlow",
+    "status": "rejected",
+    "reason": "too_many_bids (15 > 10)",
+    "score": 0,
+    "bids": 15,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299804-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D9%87%D9%86%D8%AF%D8%B3-full-stack-%D9%88devops-%D9%84%D8%B5%D9%8A%D8%A7%D9%86%D8%A9-%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9",
+    "title": "مطلوب مهندس Full Stack وDevOps لصيانة وتشغيل منصة تعليمية",
+    "status": "rejected",
+    "reason": "too_many_bids (25 > 10)",
+    "score": 0,
+    "bids": 25,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299649-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%85%D8%B4%D8%BA%D9%84-iptv-%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-android-tv-%D9%85%D8%B9-%D9%84%D9%88%D8%AD%D8%A9-%D8%AA%D8%AD%D9%83%D9%85-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%B1%D9%81%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%87%D9%88%D8%B3%D8%AA%D8%A7%D8%AA",
+    "title": "تطوير تطبيق مشغّل IPTV لأجهزة Android TV مع لوحة تحكم لإدارة السيرفرات والهوستات",
+    "status": "rejected",
+    "reason": "llm_rejected: The primary requirement is native Android TV/Flutter app development with specialized video player integration, which falls outside the backend engineer profile.",
+    "score": 20,
+    "bids": 8,
+    "budget": "$1000"
+  },
+  {
+    "url": "https://mostaql.com/project/1299793-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%85%D8%B4%D8%A7%D9%88%D9%8A%D8%B1-%D8%B1%D9%83%D8%B4%D8%A7%D8%AA-%D8%B1%D9%83%D8%B4%D8%AA%D9%8A-%D8%A7%D9%84%D8%B4%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-flutter",
+    "title": "مطلوب مبرمج لبناء تطبيق مشاوير ركشات «ركشتي الشمالية» — أندرويد (Flutter)",
+    "status": "rejected",
+    "reason": "too_many_bids (50 > 10)",
+    "score": 0,
+    "bids": 50,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1299785-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-react-%D9%88typescript-%D9%82%D8%A7%D8%A6%D9%85",
+    "title": "مراجعة تطبيق React وTypeScript قائم",
+    "status": "rejected",
+    "reason": "too_many_bids (69 > 10)",
+    "score": 0,
+    "bids": 69,
+    "budget": "غير محدد"
   }
 ]
