@@ -3571,5 +3571,14 @@
     "score": 0,
     "bids": 48,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300063-%D9%85%D8%B1%D8%A7%D8%AC%D8%B9%D8%A9-%D8%A7%D9%84%D9%83%D9%88%D8%AF-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D9%8A-%D9%84%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%88%D9%86%D8%AF%D9%88%D8%B2",
+    "title": "مراجعة الكود الحالي لبرنامج وندوز",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 10,
+    "budget": "$250"
   }
 ]
