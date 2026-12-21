@@ -3580,5 +3580,50 @@
     "score": 0,
     "bids": 10,
     "budget": "$250"
+  },
+  {
+    "url": "https://mostaql.com/project/1300135-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%88%D9%82%D8%B9-%D8%B5%D8%A7%D9%84%D9%88%D9%86-%D9%86%D8%B3%D8%A7%D8%A6%D9%8A-%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%AD%D8%AC%D8%B2-%D9%85%D9%86-%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D9%88%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%D9%8A%D8%B3",
+    "title": "تطوير موقع صالون نسائي وتشغيل الحجز من الموقع باستخدام ووردبريس",
+    "status": "rejected",
+    "reason": "too_many_bids (49 > 10)",
+    "score": 0,
+    "bids": 49,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300105-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%AA%D8%B9%D8%A7%D9%88%D9%86%D9%8A-%D8%AA%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8-%D8%A8%D8%AC%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%B9%D9%84%D9%89-%D9%82%D8%A7%D9%84%D8%A8-%D8%AC%D8%A7%D9%87%D8%B2-jobcy-%D8%A3%D9%88-superio",
+    "title": "برمجة منصة تدريب تعاوني تربط الطلاب بجهات التدريب على قالب جاهز (Jobcy أو Superio)",
+    "status": "rejected",
+    "reason": "too_many_bids (43 > 10)",
+    "score": 0,
+    "bids": 43,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300101-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%A7%D9%88%D8%AF%D9%88-%D9%84%D9%85%D8%B5%D9%86%D8%B9-%D8%A7%D8%AB%D8%A7%D8%AB",
+    "title": "برمجة برنامج اودو لمصنع اثاث",
+    "status": "rejected",
+    "reason": "too_many_bids (24 > 10)",
+    "score": 0,
+    "bids": 24,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300100-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D8%A3%D8%AA%D9%85%D8%AA%D8%A9-automation-%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D8%A3%D8%AF%D8%A7%D8%A9-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D9%87%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%AA%D9%83%D8%B1%D8%B1%D8%A9-%D8%B9%D8%A8%D8%B1-%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%B3%D8%B7%D8%AD-%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8",
+    "title": "مطلوب مبرمج أتمتة (Automation) لبناء أداة لإدارة المهام المتكررة عبر واجهة سطح المكتب",
+    "status": "rejected",
+    "reason": "too_many_bids (37 > 10)",
+    "score": 0,
+    "bids": 37,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300073-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%88%D8%AA%D8%AC%D9%87%D9%8A%D8%B2-%D9%85%D8%AA%D8%AC%D8%B1-%D9%88%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%D9%8A%D8%B3-woocommerce-%D9%84%D8%B4%D8%AD%D9%86-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%87%D8%B1-%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A7%D9%8A%D9%81-%D9%85%D8%B9-%D8%B1%D8%A8%D8%B7-api",
+    "title": "إنشاء وتجهيز متجر ووردبريس (WooCommerce) لشحن الجواهر وتطبيقات اللايف مع ربط API",
+    "status": "rejected",
+    "reason": "too_many_bids (45 > 10)",
+    "score": 0,
+    "bids": 45,
+    "budget": "غير محدد"
   }
 ]
