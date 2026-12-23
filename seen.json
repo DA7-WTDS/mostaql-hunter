@@ -3922,5 +3922,23 @@
     "score": 0,
     "bids": 19,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300594-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-figma-%D8%A5%D9%84%D9%89-%D9%85%D9%88%D9%82%D8%B9-framer",
+    "title": "تحويل تصميم Figma إلى موقع Framer",
+    "status": "rejected",
+    "reason": "llm_rejected: This is a no-code web design task converting Figma to Framer, which is completely irrelevant to backend software engineering.",
+    "score": 5,
+    "bids": 5,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1300589-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D9%88%D9%82%D8%B9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-html-css-js",
+    "title": "تصميم وتطوير واجهة موقع إلكتروني باستخدام html ,css, js",
+    "status": "rejected",
+    "reason": "too_many_bids (84 > 10)",
+    "score": 0,
+    "bids": 84,
+    "budget": "غير محدد"
   }
 ]
