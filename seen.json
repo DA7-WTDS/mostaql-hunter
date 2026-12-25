@@ -4138,5 +4138,68 @@
     "score": 0,
     "bids": 40,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300916-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D9%86%D8%B4%D8%B1-%D9%88%D8%B1%D8%A8%D8%B7-%D9%86%D8%B8%D8%A7%D9%85-laravel-11-%D9%85%D8%B9-react-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%B6%D8%A7%D9%81%D8%A9-hostinger-%D9%88%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D9%82%D8%B6-%D9%88%D8%A7%D9%84%D9%85%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%82%D8%B5%D8%A9",
+    "title": "مطلوب نشر وربط نظام Laravel 11 مع React على استضافة Hostinger واستكمال النواقض والملفات النقصة",
+    "status": "rejected",
+    "reason": "llm_rejected: The project revolves around Laravel and PHP, which is in the explicit rejection list.",
+    "score": 15,
+    "bids": 0,
+    "budget": "$100"
+  },
+  {
+    "url": "https://mostaql.com/project/1300914-%D8%B9%D9%85%D9%84-%D9%86%D8%B8%D8%A7%D9%85-%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84-%D8%A7%D9%88%D9%86-%D9%84%D8%A7%D9%8A%D9%86-%D8%A8%D8%AC%D9%88%D8%AC%D9%84-%D8%B4%D9%8A%D8%AA-%D8%A3%D9%88-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%88%D9%8A%D8%A8",
+    "title": "عمل نظام موارد بشرية متكامل اون لاين بجوجل شيت أو تطبيق ويب",
+    "status": "rejected",
+    "reason": "too_many_bids (29 > 10)",
+    "score": 0,
+    "bids": 29,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300911-%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%AF%D9%81%D8%B9-%D8%A8%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9-%D9%84%D8%A7-%D8%AA%D8%B9%D9%85%D9%84-%D9%88%D8%A5%D8%B6%D8%A7%D9%81%D8%A9-%D9%85%D9%86%D8%AA%D8%AC-%D8%AC%D8%AF%D9%8A%D8%AF",
+    "title": "إصلاح بوابة دفع بالموقع  لا تعمل وإضافة منتج جديد",
+    "status": "rejected",
+    "reason": "too_many_bids (42 > 10)",
+    "score": 0,
+    "bids": 42,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300909-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AA%D9%88%D8%B5%D9%8A%D9%84-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84",
+    "title": "برمجة تطبيق توصيل متكامل",
+    "status": "rejected",
+    "reason": "too_many_bids (36 > 10)",
+    "score": 0,
+    "bids": 36,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300906-%D9%81%D8%AD%D8%B5-%D9%88%D8%AA%D8%AD%D8%AF%D9%8A%D8%AB-%D9%85%D9%88%D9%82%D8%B9-%D9%88%D9%88%D8%B1%D8%AF-%D8%A8%D8%B1%D9%8A%D8%B3-%D9%82%D8%A7%D8%A6%D9%85",
+    "title": "فحص وتحديث موقع وورد بريس قائم",
+    "status": "rejected",
+    "reason": "too_many_bids (24 > 10)",
+    "score": 0,
+    "bids": 24,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300901-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%86%D8%B8%D8%A7%D9%85-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D9%88%D9%83%D8%A7%D8%B4%D9%8A%D8%B1-%D9%84%D9%85%D8%B7%D8%A8%D8%B9%D8%A9",
+    "title": "برمجة نظام إدارة وكاشير لمطبعة",
+    "status": "rejected",
+    "reason": "too_many_bids (83 > 10)",
+    "score": 0,
+    "bids": 83,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300889-%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A8%D9%88%D8%A7%D8%A8%D8%A9-%D8%AA%D8%AD%D9%85%D9%8A%D9%84-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D9%88%D8%AA%D8%B7%D8%A8%D9%8A%D9%82%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-laravel",
+    "title": "برمجة وتطوير بوابة تحميل برامج وتطبيقات باستخدام Laravel",
+    "status": "rejected",
+    "reason": "too_many_bids (47 > 10)",
+    "score": 0,
+    "bids": 47,
+    "budget": "غير محدد"
   }
 ]
