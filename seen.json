@@ -4345,5 +4345,41 @@
     "score": 0,
     "bids": 52,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301084-%D8%A7%D8%B3%D8%AA%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AD%D8%A7%D9%81%D8%B8%D8%A9-%D9%88%D8%B9%D9%85%D9%84-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82",
+    "title": "استعادة حافظة وعمل تطبيق",
+    "status": "rejected",
+    "reason": "too_many_bids (18 > 10)",
+    "score": 0,
+    "bids": 18,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301123-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+    "title": "موقع الكتروني",
+    "status": "rejected",
+    "reason": "too_many_bids (41 > 10)",
+    "score": 0,
+    "bids": 41,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301114-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AF%D8%B1%D8%AF%D8%B4%D8%A9",
+    "title": "تطبيق دردشة",
+    "status": "rejected",
+    "reason": "too_many_bids (19 > 10)",
+    "score": 0,
+    "bids": 19,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301089-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-%D8%A8%D8%B5%D9%8A%D8%B1%D8%A9-baseera-ai-%D9%84%D9%84%D8%AA%D8%AD%D9%83%D9%85-%D8%A7%D9%84%D8%B5%D9%88%D8%AA%D9%8A-%D9%88%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D9%81%D9%88%D9%81%D9%8A%D9%86-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+    "title": "تطوير تطبيق أندرويد (بصيرة - Baseera AI) للتحكم الصوتي ومساعدة المكفوفين بالذكاء الاصطناعي",
+    "status": "rejected",
+    "reason": "too_many_bids (21 > 10)",
+    "score": 0,
+    "bids": 21,
+    "budget": "غير محدد"
   }
 ]
