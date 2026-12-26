@@ -4291,5 +4291,59 @@
     "score": 0,
     "bids": 89,
     "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301080-%D9%85%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D9%85%D9%86-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9-%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-%D8%B4%D8%A7%D8%B4%D8%A9-%D9%84%D8%AE%D8%B7%D9%88%D8%A9-%D8%A7%D9%84%D8%AF%D9%81%D8%B9-%D9%81%D9%8A-google-play-%D8%A8%D8%AF%D9%88%D9%86-%D8%B4%D8%B1%D8%A7%D8%A1",
+    "title": "مستخدم من السعودية لتسجيل شاشة لخطوة الدفع في Google Play (بدون شراء)",
+    "status": "rejected",
+    "reason": "llm_rejected: This is a manual user testing and screen recording micro-task, completely unrelated to backend engineering.",
+    "score": 0,
+    "bids": 8,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1301078-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%88%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%88%D9%82%D8%B9-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-wordpress-%D9%88latepoint",
+    "title": "إنشاء وتطوير موقع منصة تعليمية باستخدام WordPress وLatePoint",
+    "status": "rejected",
+    "reason": "too_many_bids (23 > 10)",
+    "score": 0,
+    "bids": 23,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301062-%D8%AA%D9%88%D9%81%D9%8A%D8%B1-12-%D9%85%D8%AE%D8%AA%D8%A8%D8%B1-%D8%AD%D9%82%D9%8A%D9%82%D9%8A-%D9%84%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF-google-play-closed-testing",
+    "title": "توفير 12 مختبر حقيقي لتطبيق أندرويد (Google Play Closed Testing)",
+    "status": "rejected",
+    "reason": "llm_error",
+    "score": 0,
+    "bids": 9,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1301058-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%84%D8%B9%D8%A8%D8%A9-mafia-%D8%B5%D9%88%D8%AA-%D9%88%D8%B5%D9%88%D8%B1%D8%A9-%D9%84%D9%84%D8%A2%D9%8A%D9%81%D9%88%D9%86-%D9%88-%D8%A7%D9%84%D8%A3%D9%86%D8%AF%D8%B1%D9%88%D9%8A%D8%AF",
+    "title": "تطوير تطبيق لعبة Mafia صوت وصورة للآيفون و الأندرويد",
+    "status": "rejected",
+    "reason": "too_many_bids (21 > 10)",
+    "score": 0,
+    "bids": 21,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301041-%D9%85%D8%B7%D9%84%D9%88%D8%A8-%D8%A8%D9%88%D8%AA-%D8%AA%D9%84%D9%8A%D8%AC%D8%B1%D8%A7%D9%85-%D8%A8%D8%A7%D9%8A%D8%AB%D9%88%D9%86",
+    "title": "مطلوب بوت تليجرام بايثون",
+    "status": "rejected",
+    "reason": "too_many_bids (48 > 10)",
+    "score": 0,
+    "bids": 48,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1300274-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%85%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D9%84%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%86%D8%B4%D8%A7%D8%B7-%D8%A7%D9%84%D8%B7%D9%84%D8%A7%D8%A8%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A8%D9%82%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA",
+    "title": "منصة تعليمية مستدامة لإدارة النشاط الطلابي والمبادرات والمسابقات والشهادات",
+    "status": "rejected",
+    "reason": "too_many_bids (52 > 10)",
+    "score": 0,
+    "bids": 52,
+    "budget": "غير محدد"
   }
 ]
