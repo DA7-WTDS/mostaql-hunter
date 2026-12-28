@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://mostaql.com/project/1294992-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%D9%8A%D8%B3-senior-wordpress-dev",
-    "title": "مبرمج وردبريس Senior Wordpress Dev",
-    "status": "rejected",
-    "reason": "too_many_bids (47 > 10)",
-    "score": 0,
-    "bids": 47,
-    "budget": "غير محدد"
-  },
-  {
-    "url": "https://mostaql.com/project/1295210-%D8%B1%D8%A4%D9%8A%D8%A9-%D8%AD%D8%A7%D8%B3%D9%88%D8%A8%D9%8A%D8%A9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D9%86%D9%85%D8%A7%D8%B0%D8%AC-yolo-%D9%88%D8%AA%D8%B4%D8%BA%D9%8A%D9%84%D9%87%D8%A7-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D8%AC%D9%87%D8%B2%D8%A9-%D8%A7%D9%84%D8%B7%D8%B1%D9%81%D9%8A%D8%A9",
-    "title": "رؤية حاسوبية لتطوير وتحسين نماذج YOLO وتشغيلها على الأجهزة الطرفية",
-    "status": "rejected",
-    "reason": "too_many_bids (16 > 10)",
-    "score": 0,
-    "bids": 16,
-    "budget": "غير محدد"
-  },
-  {
-    "url": "https://mostaql.com/project/1295200-%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D9%81%D9%8A-%D8%AA%D8%A3%D9%83%D9%8A%D8%AF-%D8%AD%D8%B3%D8%A7%D8%A8-%D9%85%D8%B7%D9%88%D8%B1-google-developer",
-    "title": "مساعدة في تأكيد حساب مطور Google Developer",
-    "status": "rejected",
-    "reason": "llm_error",
-    "score": 0,
-    "bids": 9,
-    "budget": "$50"
-  },
-  {
-    "url": "https://mostaql.com/project/1283464-%D8%B3%D9%83%D8%B1%D9%8A%D8%A8%D8%AA-%D9%84%D8%AD%D9%81%D8%B8-%D8%A7%D9%84%D8%AF%D8%A7%D8%AA%D8%A7",
-    "title": "سكريبت لحفظ الداتا",
-    "status": "rejected",
-    "reason": "too_many_bids (83 > 10)",
-    "score": 0,
-    "bids": 83,
-    "budget": "غير محدد"
-  },
-  {
     "url": "https://mostaql.com/project/1295182-%D8%A5%D8%B9%D8%A7%D8%AF%D8%A9-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%88%D9%82%D8%B9-%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D9%85%D9%8A%D8%A7%D9%87-%D9%88%D8%B5%D8%B1%D9%81-%D8%B5%D8%AD%D9%8A-%D8%B9%D9%84%D9%89-%D9%88%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%D9%8A%D8%B3-%D8%B9%D8%B1%D8%A8%D9%8A-%D8%A5%D9%86%D8%AC%D9%84%D9%8A%D8%B2%D9%8A",
     "title": "إعادة تصميم موقع شركة مقاولات مياه وصرف صحي على ووردبريس (عربي / إنجليزي)",
     "status": "rejected",
@@ -4497,6 +4461,42 @@
     "reason": "too_many_bids (33 > 10)",
     "score": 0,
     "bids": 33,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301474-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%86%D8%B5%D8%A9-%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%85%D8%AA%D9%83%D8%A7%D9%85%D9%84%D8%A9-moodle-wordpress-%D9%85%D8%B9-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AC%D9%88%D8%A7%D9%84",
+    "title": "إنشاء منصة تعليمية متكاملة (Moodle + WordPress) مع تطبيق جوال",
+    "status": "rejected",
+    "reason": "llm_rejected: The project revolves around WordPress, Moodle setup, and mobile app customization, which fall into the explicit rejection categories.",
+    "score": 10,
+    "bids": 7,
+    "budget": "$1000"
+  },
+  {
+    "url": "https://mostaql.com/project/1301451-%D9%85%D9%86%D8%B3%D9%8A-%D8%B4%D8%A7%D8%AA-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%AF%D8%B1%D8%AF%D8%B4%D8%A9-%D8%B5%D9%88%D8%AA%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D8%A7%D8%B1%D9%81",
+    "title": "منسي شات تطبيق دردشة صوتية وتعارف",
+    "status": "rejected",
+    "reason": "too_many_bids (20 > 10)",
+    "score": 0,
+    "bids": 20,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301433-%D8%B1%D8%A8%D8%B7-%D9%85%D9%86%D8%B5%D8%A9-%D9%87%D8%A7%D8%AA%D9%81-hatifio-%D9%85%D8%B9-%D9%86%D8%B8%D8%A7%D9%85-%D8%AF%D9%8A%D9%86%D8%AA%D9%83-dentek-%D9%84%D8%A5%D8%B1%D8%B3%D8%A7%D9%84-%D8%AA%D8%B0%D9%83%D9%8A%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%B9%D8%A8%D8%B1-api",
+    "title": "ربط منصة هاتف (Hatif.io) مع نظام دينتك (Dentek) لإرسال تذكيرات المواعيد عبر API",
+    "status": "rejected",
+    "reason": "too_many_bids (76 > 10)",
+    "score": 0,
+    "bids": 76,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301414-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%85%D9%88%D9%82%D8%B9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D8%AA%D9%82%D8%AF%D9%8A%D9%85-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA",
+    "title": "إنشاء موقع الإلكتروني لتقديم الخدمات",
+    "status": "rejected",
+    "reason": "too_many_bids (96 > 10)",
+    "score": 0,
+    "bids": 96,
     "budget": "غير محدد"
   }
 ]
