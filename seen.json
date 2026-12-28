@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://mostaql.com/project/1295333-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D9%88%D9%82%D8%B9%D9%8A",
-    "title": "تعديلات على موقعي",
-    "status": "rejected",
-    "reason": "too_many_bids (59 > 10)",
-    "score": 0,
-    "bids": 59,
-    "budget": "غير محدد"
-  },
-  {
-    "url": "https://mostaql.com/project/1295258-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%81%D8%A7%D8%AE%D8%B1-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D8%B3%D9%84%D8%A9-salla",
-    "title": "تصميم متجر إلكتروني فاخر على منصة سلة Salla",
-    "status": "rejected",
-    "reason": "too_many_bids (39 > 10)",
-    "score": 0,
-    "bids": 39,
-    "budget": "غير محدد"
-  },
-  {
-    "url": "https://mostaql.com/project/1295292-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D8%B5%D9%81%D8%AD%D8%A9-%D8%AF%D9%81%D8%B9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D9%86%D9%87%D8%B1-%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%AF%D9%88%D8%AF%D8%A9",
-    "title": "إنشاء صفحة دفع إلكتروني لشركة نهر العروبة المحدودة",
-    "status": "rejected",
-    "reason": "too_many_bids (66 > 10)",
-    "score": 0,
-    "bids": 66,
-    "budget": "غير محدد"
-  },
-  {
-    "url": "https://mostaql.com/project/1295270-%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D9%88%D8%AA%D9%82%D9%8A%D9%8A%D9%85-%D9%84%D8%B9%D8%A8%D8%A9-%D8%AA%D9%85-%D8%A8%D8%B1%D9%85%D8%AC%D8%AA%D9%87%D8%A7",
-    "title": "اختبار وتقييم لعبة تم برمجتها",
-    "status": "rejected",
-    "reason": "too_many_bids (38 > 10)",
-    "score": 0,
-    "bids": 38,
-    "budget": "غير محدد"
-  },
-  {
     "url": "https://mostaql.com/project/1294992-%D9%85%D8%A8%D8%B1%D9%85%D8%AC-%D9%88%D8%B1%D8%AF%D8%A8%D8%B1%D9%8A%D8%B3-senior-wordpress-dev",
     "title": "مبرمج وردبريس Senior Wordpress Dev",
     "status": "rejected",
@@ -4461,6 +4425,78 @@
     "reason": "too_many_bids (83 > 10)",
     "score": 0,
     "bids": 83,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301358-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D9%88%D8%AA%D8%AE%D8%B5%D9%8A%D8%B5-%D9%86%D8%B8%D8%A7%D9%85-zoho-crm-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%D8%A9-%D9%81%D9%8A-%D8%AA%D9%88%D8%B2%D9%8A%D8%B9-%D9%85%D8%B3%D8%AA%D9%84%D8%B2%D9%85%D8%A7%D8%AA-%D8%B7%D8%A8-%D8%A7%D9%84%D8%A3%D8%B3%D9%86%D8%A7%D9%86",
+    "title": "إعداد وتخصيص نظام Zoho CRM لشركة متخصصة في توزيع مستلزمات طب الأسنان",
+    "status": "rejected",
+    "reason": "too_many_bids (13 > 10)",
+    "score": 0,
+    "bids": 13,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301373-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%86%D8%B5%D8%A9-%D8%A3%D9%84%D8%B9%D8%A7%D8%A8-%D8%AA%D9%81%D8%A7%D8%B9%D9%84%D9%8A%D8%A9-web-app",
+    "title": "تصميم منصة ألعاب تفاعلية  Web App",
+    "status": "rejected",
+    "reason": "too_many_bids (41 > 10)",
+    "score": 0,
+    "bids": 41,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301361-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D9%87%D9%8A%D9%83%D9%84%D8%A9-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D9%85%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D9%84%D9%88%D8%AD%D8%A9-%D8%AA%D8%AD%D9%83%D9%85-%D8%AA%D9%86%D9%81%D9%8A%D8%B0%D9%8A%D8%A9-cfo-dashboard-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA-%D9%88%D9%88%D8%B3%D8%A7%D8%B7%D8%A9-%D8%B9%D9%82%D8%A7%D8%B1%D9%8A%D8%A9",
+    "title": "تصميم وهيكلة منظومة مالية ولوحة تحكم تنفيذية [CFO Dashboard] لشركة استشارات ووساطة عقارية",
+    "status": "rejected",
+    "reason": "too_many_bids (33 > 10)",
+    "score": 0,
+    "bids": 33,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301270-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AE%D8%AF%D9%85%D8%A9-%D8%B4%D8%AD%D9%86-%D8%B9%D9%85%D9%84%D8%A7%D8%AA-tiktok-%D8%B9%D8%A8%D8%B1-%D9%85%D9%88%D9%82%D8%B9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A",
+    "title": "تطوير خدمة شحن عملات TikTok عبر موقع إلكتروني",
+    "status": "rejected",
+    "reason": "llm_rejected: Relevant backend integration and automation task, but the existing tech stack is unspecified and the $100 budget is very low for this scope.",
+    "score": 65,
+    "bids": 5,
+    "budget": "$100"
+  },
+  {
+    "url": "https://mostaql.com/project/1301360-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D8%A3%D9%88%D9%84%D9%8A-%D9%84%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%86%D8%B8%D8%A7%D9%85-saas-%D9%84%D8%B4%D8%B1%D9%83%D8%A9-%D8%A8%D8%B1%D9%85%D8%AC%D9%8A%D8%A7%D8%AA",
+    "title": "مشروع أولي لإنشاء نظام saas لشركة برمجيات",
+    "status": "rejected",
+    "reason": "too_many_bids (31 > 10)",
+    "score": 0,
+    "bids": 31,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301164-%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D8%A3%D8%AF%D8%A7%D8%A1-%D9%85%D8%AA%D8%AC%D8%B1-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%B9%D9%84%D9%89-%D8%B3%D9%84%D8%A9",
+    "title": "تحسين أداء متجر إلكتروني على سلة",
+    "status": "rejected",
+    "reason": "too_many_bids (30 > 10)",
+    "score": 0,
+    "bids": 30,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301347-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%85%D9%88%D9%82%D8%B9-%D9%84%D9%86%D8%B4%D8%A7%D8%B7-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1",
+    "title": "تصميم موقع لنشاط خدمات العملاء",
+    "status": "rejected",
+    "reason": "too_many_bids (47 > 10)",
+    "score": 0,
+    "bids": 47,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301338-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D9%82%D8%A8%D9%8A%D9%84%D8%AA%D9%8A",
+    "title": "تطوير تطبيق قبيلتي",
+    "status": "rejected",
+    "reason": "too_many_bids (33 > 10)",
+    "score": 0,
+    "bids": 33,
     "budget": "غير محدد"
   }
 ]
