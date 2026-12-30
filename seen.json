@@ -1,41 +1,5 @@
 [
   {
-    "url": "https://mostaql.com/project/1295380-%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA-%D8%AA%D9%82%D9%86%D9%8A%D8%A9-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B5%D8%A9-container-security-digital-forensics-%D9%81%D9%8A-%D8%A8%D9%8A%D8%A6%D8%A9-on-premises",
-    "title": "استشارات تقنية لتطوير منصة Container Security & Digital Forensics في بيئة On-Premises",
-    "status": "rejected",
-    "reason": "llm_error",
-    "score": 0,
-    "bids": 5,
-    "budget": "$2500"
-  },
-  {
-    "url": "https://mostaql.com/project/1295357-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9-%D8%AF%D8%A7%D8%AE%D9%84-%D9%85%D9%88%D9%82%D8%B9%D9%8A-%D9%88%D8%AA%D8%AD%D8%B3%D9%8A%D9%86-%D8%A7%D9%84%D9%80-ai",
-    "title": "تعديلات بسيطة داخل موقعي وتحسين الـ AI",
-    "status": "rejected",
-    "reason": "too_many_bids (51 > 10)",
-    "score": 0,
-    "bids": 51,
-    "budget": "غير محدد"
-  },
-  {
-    "url": "https://mostaql.com/project/1295276-%D8%A5%D9%86%D8%B4%D8%A7%D8%A1-%D9%84%D8%B9%D8%A8%D8%A9-%D8%B1%D8%B9%D8%A8-3d",
-    "title": "إنشاء لعبة رعب 3D",
-    "status": "rejected",
-    "reason": "llm_error",
-    "score": 0,
-    "bids": 7,
-    "budget": "$2500"
-  },
-  {
-    "url": "https://mostaql.com/project/1295498-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D8%AF%D8%A7%D8%B4-%D8%A8%D9%88%D8%B1%D8%AF-%D8%AE%D8%A7%D8%B5-%D8%A8%D8%B4%D8%B1%D9%83%D8%A9",
-    "title": "تصميم  داش بورد خاص بشركة",
-    "status": "rejected",
-    "reason": "too_many_bids (60 > 10)",
-    "score": 0,
-    "bids": 60,
-    "budget": "غير محدد"
-  },
-  {
     "url": "https://mostaql.com/project/1295488-%D8%AA%D8%B5%D9%85%D9%8A%D9%85-%D9%88%D8%A8%D8%B1%D9%85%D8%AC%D8%A9-%D9%85%D9%88%D9%82%D8%B9-%D9%84%D9%85%D8%B7%D8%B9%D9%85-%D9%88%D9%85%D8%AE%D8%A8%D8%B2-%D9%85%D9%86%D8%A7%D9%82%D9%8A%D8%B4%D9%88",
     "title": "تصميم وبرمجة موقع لمطعم ومخبز (مناقيشو)",
     "status": "rejected",
@@ -4497,6 +4461,42 @@
     "reason": "too_many_bids (118 > 10)",
     "score": 0,
     "bids": 118,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301776-%D8%A8%D9%86%D8%A7%D8%A1-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A2%D9%8A%D9%81%D9%88%D9%86-%D9%82%D8%A7%D8%A6%D9%85-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-xcode-26-%D9%88%D8%A5%D8%B5%D9%84%D8%A7%D8%AD-%D8%A3%D8%AE%D8%B7%D8%A7%D8%A1-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1",
+    "title": "بناء تطبيق آيفون قائم باستخدام Xcode 26 وإصلاح أخطاء البناء",
+    "status": "rejected",
+    "reason": "llm_rejected: This is a native iOS application build and troubleshooting task, which falls under the explicit reject list.",
+    "score": 10,
+    "bids": 7,
+    "budget": "$50"
+  },
+  {
+    "url": "https://mostaql.com/project/1301750-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-front-end-%D9%84%D9%85%D8%AA%D8%AC%D8%B1-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-angular",
+    "title": "تطوير Front-end لمتجر إلكتروني باستخدام Angular",
+    "status": "rejected",
+    "reason": "too_many_bids (67 > 10)",
+    "score": 0,
+    "bids": 67,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301735-%D9%85%D8%B7%D9%88%D8%B1-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-webpage-%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1-pdf",
+    "title": "مطور لتطوير Webpage لتحرير PDF",
+    "status": "rejected",
+    "reason": "too_many_bids (68 > 10)",
+    "score": 0,
+    "bids": 68,
+    "budget": "غير محدد"
+  },
+  {
+    "url": "https://mostaql.com/project/1301727-%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%88%D8%AA%D8%A3%D9%85%D9%8A%D9%86-%D9%88%D9%86%D8%B4%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%A8%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B3%D8%AD%D8%A7%D8%A8%D9%8A%D8%A9-saas",
+    "title": "استكمال تطوير وتأمين ونشر نظام إدارة البيانات على البيئة السحابية (SaaS)",
+    "status": "rejected",
+    "reason": "too_many_bids (64 > 10)",
+    "score": 0,
+    "bids": 64,
     "budget": "غير محدد"
   }
 ]
